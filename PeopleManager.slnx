@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PeopleManager.Model/PeopleManager.Model.csproj" Id="0813a8e2-e468-47a1-a04d-b47e9a7e16d2" />
+  <Project Path="PeopleManager.Repository/PeopleManager.Repository.csproj" Id="27ffc4f3-9835-4e6b-a363-474c8e6e1d7a" />
+  <Project Path="PeopleManager.Services/PeopleManager.Services.csproj" Id="b8c02751-38a1-4d79-b25a-8df79d405c96" />
+  <Project Path="PeopleManager.Ui.Mvc/PeopleManager.Ui.Mvc.csproj" />
+</Solution>
